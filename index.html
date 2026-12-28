@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dr. Aradhya Neeraj Mathur, 3D vision and multimodal learning</title>
+<meta name="description" content="Research scientist at Adobe working on 3D reconstruction, Gaussian splatting, vision-language models and robotics.">
+<meta name="theme-color" content="#131d26">
+<meta property="og:title" content="Dr. Aradhya Neeraj Mathur">
+<meta property="og:description" content="3D reconstruction, Gaussian splatting, vision-language models and robotics.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://aradhyamathur.github.io/aradhya.github.io/assets/preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/saira.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#publications">Skip to publications</a>
+<canvas id="scene" aria-hidden="true"></canvas>
+<div class="shade" aria-hidden="true"></div>
+
+<header>
+  <a class="name" data-stop href="#top">Dr. Aradhya Mathur</a>
+  <nav aria-label="Main"><a data-stop href="#curvy">Projects</a><a href="#publications">Publications</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+</header>
+
+<main>
+  <div class="walk">
+    <section class="stop" id="top" data-side="left">
+      <div class="view"><div class="plate intro">
+        <h1>Dr. Aradhya <span>Neeraj Mathur</span></h1>
+        <p>I rebuild 3D worlds from partial evidence: a few slices, one photograph, a line of text. Research scientist at Adobe, PhD from IIIT-Delhi, now taking 3D vision into robotics.</p>
+        <p class="hint">Scroll to walk the avenue</p>
+      </div></div>
+    </section>
+
+    <section class="stop" id="curvy" data-side="left" aria-labelledby="curvy-h">
+      <div class="view"><article class="plate">
+        <h2 id="curvy-h">Curvy</h2>
+        <p class="lead">Surfaces from a few slices</p>
+        <p>Give Curvy a handful of planar cross-sections and it recovers the shape they came from. Each slice is encoded as a compact parametric polyline, and a graph neural network fills in the surface between them.</p>
+        <p class="see">Thirteen slices of the Stanford bunny, then the surface they describe.</p>
+        <p class="meta">GRAPP 2025, with Apoorv Khattar and Ojaswa Sharma</p>
+        <p class="links"><a class="btn" href="https://arxiv.org/abs/2409.00829">Read the paper</a><a class="btn" href="https://dx.doi.org/10.5220/0013300500003912">Published version</a></p>
+      </article></div>
+    </section>
+
+    <section class="stop" id="mvgaussian" data-side="right" aria-labelledby="mvgaussian-h">
+      <div class="view"><article class="plate">
+        <h2 id="mvgaussian-h">MVGaussian</h2>
+        <p class="lead">From a sentence to a 3D object</p>
+        <p>Text-to-3D often grows a second face on the back of its subject. MVGaussian guides 3D Gaussians from several views at once and keeps them close to the surface, reaching a finished object in about half an hour of training.</p>
+        <p class="see">A loose cloud of colored Gaussians pulled into a painted teapot by a ring of cameras.</p>
+        <p class="meta">Preprint 2024, led by Phu Pham, with Ojaswa Sharma and Aniket Bera. It follows RL Dreams, which steers 3D generation with reward gradients.</p>
+        <p class="links"><a class="btn" href="https://arxiv.org/abs/2409.06620">Read MVGaussian</a><a class="btn" href="https://arxiv.org/abs/2312.04806">Read RL Dreams</a></p>
+      </article></div>
+    </section>
+
+    <section class="stop" id="designsense" data-side="left" aria-labelledby="designsense-h">
+      <div class="view"><article class="plate">
+        <h2 id="designsense-h">DesignSense</h2>
+        <p class="lead">Teaching models which layout looks right</p>
+        <p>The same elements can make a good poster or a bad one. DesignSense is a dataset of 10,235 human-judged layout pairs, plus a reward model trained on them that beats the strongest proprietary baseline by 54.6% in Macro F1.</p>
+        <p class="see">One set of elements, two arrangements. People preferred the one on the right.</p>
+        <p class="meta">Preprint 2026, with colleagues at Adobe MDSR. Related: Steer, Don&#x27;t Retrain, accepted at AAAI 2027.</p>
+        <p class="links"><a class="btn" href="https://arxiv.org/abs/2602.23438">Read the paper</a></p>
+      </article></div>
+    </section>
+
+    <section class="stop" id="hire" data-side="right" aria-labelledby="hire-h">
+      <div class="view"><article class="plate">
+        <h2 id="hire-h">HIRE</h2>
+        <p class="lead">Fine print without the extra compute</p>
+        <p>Multimodal models usually read small detail by running their vision encoder many times over. HIRE enriches the features from a single pass instead, cutting FLOPs by 35% in high-resolution pipelines while staying competitive on visual question answering.</p>
+        <p class="see">Coarse feature cells resolving into an eye chart.</p>
+        <p class="meta">CVPR 2025 Workshop, led by Nikitha SR, with colleagues at Adobe MDSR</p>
+        <p class="links"><a class="btn" href="https://arxiv.org/abs/2506.17608">Read the paper</a></p>
+      </article></div>
+    </section>
+
+    <section class="stop" id="medical" data-side="left" aria-labelledby="medical-h">
+      <div class="view"><article class="plate">
+        <h2 id="medical-h">Medical volume colorization</h2>
+        <p class="lead">Color for scans that never had any</p>
+        <p>MRI volumes are gray. This work carries color from a single 2D photograph into the full 3D volume in real time, so anatomy can be rendered the way it looks.</p>
+        <p class="see">A synthetic head volume, cut down the middle, taking on color from the crown down.</p>
+        <p class="meta">WACV 2021, with Apoorv Khattar and Ojaswa Sharma</p>
+        <p class="links"><a class="btn" href="https://doi.org/10.1109/WACV48630.2021.00289">Read the paper</a><a class="btn" href="https://github.com/graphics-research-group/2D-To-3D-Medical-Image-Colorization">Get the code</a></p>
+      </article></div>
+    </section>
+
+    <section class="stop" id="aerial" data-side="right" aria-labelledby="aerial-h">
+      <div class="view"><article class="plate">
+        <h2 id="aerial-h">Aerial autonomy</h2>
+        <p class="lead">Drones that see where they land</p>
+        <p>I am building a Gaussian-splat camera for PX4 flight simulation in Gazebo, so vision code can be tested against scenes that look real. Alongside it are a from-scratch flight simulator with wind drift, a vision-guided landing test, and an ESP32-S3 micro drone meant for two-drone collaborative SLAM.</p>
+        <p class="see">A quadrotor finding its blue landing target.</p>
+        <p class="meta">In progress</p>
+      </article></div>
+    </section>
+
+    <section class="stop" id="robotics" data-side="left" aria-labelledby="robotics-h">
+      <div class="view"><article class="plate">
+        <h2 id="robotics-h">Robotics tools</h2>
+        <p class="lead">Better benches for robot builders</p>
+        <p>RoboForge is a Rust-based robotics IDE that keeps ROS, PX4, MuJoCo, Gazebo and Isaac Sim toolchains isolated so they can live on one machine. gradrender brings differentiable renderers into robot simulators, starting with Isaac Lab.</p>
+        <p class="see">A robot arm going from wireframe to rendered surface.</p>
+        <p class="meta">In progress</p>
+      </article></div>
+    </section>
+  </div>
+
+  <div class="paper">
+    <section id="focus" aria-labelledby="foc-h">
+      <h2 id="foc-h">Research focus</h2>
+      <div class="focus">
+        <p>My PhD covered 3D reconstruction and synthesis: recovering geometry from parametric cross-sections with graph networks, and generating 3D from text with Gaussian splatting, score distillation and reinforcement learning.</p>
+        <p>I am now interested in 3D foundation models, multimodal spatial reasoning, world models, embodied perception and vision-language-action systems.</p>
+        <p class="tools">I work in Python and C++, across vision-language models, diffusion models, GANs, VAEs, NeRFs, Gaussian splatting and reinforcement learning.</p>
+      </div>
+    </section>
+    <section id="publications" aria-labelledby="pub-h">
+      <h2 id="pub-h">Publications</h2>
+      <ol class="pubs">
+        <li>
+          <h3>Steer, Don’t Retrain: Test-Time Aesthetic Refinement of Frozen Vision-Language Layout Generators</h3>
+          <!-- Add the author list and a Paper link here once the preprint is out -->
+          <p>AAAI, 2027</p>
+          <p>Accepted. Preprint coming soon.</p>
+        </li>
+        <li>
+          <h3>DesignSense: A Human Preference Dataset and Reward Modeling Framework for Graphic Layout Generation</h3>
+          <p>Varun Gopal, Rishabh Jain, <b>Aradhya Neeraj Mathur</b>, Nikitha SR, Sohan Patnaik, Sudhir Yarram, Mayur Hemani, Balaji Krishnamurthy, Mausoom Sarkar</p>
+          <p>arXiv preprint, 2026</p>
+          <div class="refs"><a href="https://arxiv.org/abs/2602.23438">Paper</a>
+            <details><summary>BibTeX</summary><pre>@article{gopal2026designsense,
+  title     = {DesignSense: A Human Preference Dataset and Reward Modeling Framework for Graphic Layout Generation},
+  author    = {Varun Gopal and Rishabh Jain and Aradhya Neeraj Mathur and Nikitha SR and Sohan Patnaik and Sudhir Yarram and Mayur Hemani and Balaji Krishnamurthy and Mausoom Sarkar},
+  journal   = {arXiv preprint arXiv:2602.23438},
+  year      = {2026}
+}</pre><button class="copy" type="button">Copy BibTeX</button></details></div>
+        </li>
+        <li>
+          <h3>HIRE: Lightweight High-Resolution Image Feature Enrichment for Multimodal LLMs</h3>
+          <p>Nikitha SR, <b>Aradhya Neeraj Mathur</b>, Tarun Ram Menta, Rishabh Jain, Mausoom Sarkar</p>
+          <p>CVPR Workshop on What&#x27;s Next in Multimodal Foundation Models, 2025</p>
+          <div class="refs"><a href="https://arxiv.org/abs/2506.17608">Paper</a>
+            <details><summary>BibTeX</summary><pre>@inproceedings{sr2025hire,
+  title     = {HIRE: Lightweight High-Resolution Image Feature Enrichment for Multimodal LLMs},
+  author    = {Nikitha SR and Aradhya Neeraj Mathur and Tarun Ram Menta and Rishabh Jain and Mausoom Sarkar},
+  booktitle = {CVPR Workshop on What&#x27;s Next in Multimodal Foundation Models},
+  year      = {2025},
+  note      = {arXiv:2506.17608}
+}</pre><button class="copy" type="button">Copy BibTeX</button></details></div>
+        </li>
+        <li>
+          <h3>Curvy: A Parametric Cross-section based Surface Reconstruction</h3>
+          <p><b>Aradhya Neeraj Mathur</b>, Apoorv Khattar, Ojaswa Sharma</p>
+          <p>GRAPP, 2025</p>
+          <div class="refs"><a href="https://dx.doi.org/10.5220/0013300500003912">Paper</a><a href="https://arxiv.org/abs/2409.00829">arXiv</a>
+            <details><summary>BibTeX</summary><pre>@inproceedings{mathur2025curvy,
+  title     = {Curvy: A Parametric Cross-section based Surface Reconstruction},
+  author    = {Aradhya Neeraj Mathur and Apoorv Khattar and Ojaswa Sharma},
+  booktitle = {GRAPP},
+  year      = {2025},
+  doi       = {10.5220/0013300500003912}
+}</pre><button class="copy" type="button">Copy BibTeX</button></details></div>
+        </li>
+        <li>
+          <h3>MVGaussian: High-Fidelity text-to-3D Content Generation with Multi-View Guidance and Surface Densification</h3>
+          <p>Phu Pham, <b>Aradhya Neeraj Mathur</b>, Ojaswa Sharma, Aniket Bera</p>
+          <p>arXiv preprint, 2024</p>
+          <div class="refs"><a href="https://arxiv.org/abs/2409.06620">Paper</a>
+            <details><summary>BibTeX</summary><pre>@article{pham2024mvgaussian,
+  title     = {MVGaussian: High-Fidelity text-to-3D Content Generation with Multi-View Guidance and Surface Densification},
+  author    = {Phu Pham and Aradhya Neeraj Mathur and Ojaswa Sharma and Aniket Bera},
+  journal   = {arXiv preprint arXiv:2409.06620},
+  year      = {2024}
+}</pre><button class="copy" type="button">Copy BibTeX</button></details></div>
+        </li>
+        <li>
+          <h3>RL Dreams: Policy Gradient Optimization for Score Distillation based 3D Generation</h3>
+          <p><b>Aradhya Neeraj Mathur</b>, Phu Pham, Aniket Bera, Ojaswa Sharma</p>
+          <p>arXiv preprint, 2023</p>
+          <div class="refs"><a href="https://arxiv.org/abs/2312.04806">Paper</a>
+            <details><summary>BibTeX</summary><pre>@article{mathur2023rl,
+  title     = {RL Dreams: Policy Gradient Optimization for Score Distillation based 3D Generation},
+  author    = {Aradhya Neeraj Mathur and Phu Pham and Aniket Bera and Ojaswa Sharma},
+  journal   = {arXiv preprint arXiv:2312.04806},
+  year      = {2023}
+}</pre><button class="copy" type="button">Copy BibTeX</button></details></div>
+        </li>
+        <li>
+          <h3>SLI-pSp: Injecting Multi-Scale Spatial Layout in pSp</h3>
+          <p><b>Aradhya Neeraj Mathur</b>, Anish Madan, Ojaswa Sharma</p>
+          <p>WACV, 2023</p>
+          <div class="refs"><a href="https://openaccess.thecvf.com/content/WACV2023/html/Mathur_SLI-pSp_Injecting_Multi-Scale_Spatial_Layout_in_pSp_WACV_2023_paper.html">Paper</a>
+            <details><summary>BibTeX</summary><pre>@inproceedings{mathur2023slipsp,
+  title     = {SLI-pSp: Injecting Multi-Scale Spatial Layout in pSp},
+  author    = {Aradhya Neeraj Mathur and Anish Madan and Ojaswa Sharma},
+  booktitle = {WACV},
+  year      = {2023},
+  doi       = {10.1109/WACV56688.2023.00408}
+}</pre><button class="copy" type="button">Copy BibTeX</button></details></div>
+        </li>
+        <li>
+          <h3>2D to 3D Medical Image Colorization</h3>
+          <p><b>Aradhya Neeraj Mathur</b>, Apoorv Khattar, Ojaswa Sharma</p>
+          <p>WACV, 2021</p>
+          <div class="refs"><a href="https://doi.org/10.1109/WACV48630.2021.00289">Paper</a><a href="https://github.com/graphics-research-group/2D-To-3D-Medical-Image-Colorization">Code</a>
+            <details><summary>BibTeX</summary><pre>@inproceedings{mathur20212d,
+  title     = {2D to 3D Medical Image Colorization},
+  author    = {Aradhya Neeraj Mathur and Apoorv Khattar and Ojaswa Sharma},
+  booktitle = {WACV},
+  year      = {2021},
+  doi       = {10.1109/WACV48630.2021.00289}
+}</pre><button class="copy" type="button">Copy BibTeX</button></details></div>
+        </li>
+        <li>
+          <h3>LiFi: Towards Linguistically Informed Frame Interpolation</h3>
+          <p><b>Aradhya Neeraj Mathur</b>, Devansh Batra, Yaman Kumar Singla, Rajiv Ratn Shah, Changyou Chen, Roger Zimmermann</p>
+          <p>ICASSP, 2021</p>
+          <div class="refs"><a href="https://arxiv.org/abs/2010.16078">Paper</a>
+            <details><summary>BibTeX</summary><pre>@inproceedings{mathur2021lifi,
+  title     = {LiFi: Towards Linguistically Informed Frame Interpolation},
+  author    = {Aradhya Neeraj Mathur and Devansh Batra and Yaman Kumar Singla and Rajiv Ratn Shah and Changyou Chen and Roger Zimmermann},
+  booktitle = {ICASSP},
+  year      = {2021},
+  note      = {arXiv:2010.16078}
+}</pre><button class="copy" type="button">Copy BibTeX</button></details></div>
+        </li>
+        <li>
+          <h3>Multimodal Medical Volume Colorization from 2D Style</h3>
+          <p><b>Aradhya Neeraj Mathur</b>, Apoorv Khattar, Ojaswa Sharma</p>
+          <p>arXiv preprint, 2020</p>
+          <div class="refs"><a href="https://arxiv.org/abs/2004.11702">Paper</a>
+            <details><summary>BibTeX</summary><pre>@article{mathur2020multimodal,
+  title     = {Multimodal Medical Volume Colorization from 2D Style},
+  author    = {Aradhya Neeraj Mathur and Apoorv Khattar and Ojaswa Sharma},
+  journal   = {arXiv preprint arXiv:2004.11702},
+  year      = {2020}
+}</pre><button class="copy" type="button">Copy BibTeX</button></details></div>
+        </li>
+      </ol>
+    </section>
+    <section id="experience" aria-labelledby="exp-h">
+      <h2 id="exp-h">Experience</h2>
+      <ol class="jobs">
+        <li><p class="when">May 2024 to now</p><div><h3>Machine Learning Research Scientist</h3><p>Adobe, Media and Data Science Research</p><p>Template design, visual understanding, and reward models for generating and judging aesthetics. Led several models from research through to production, tuned for both speed and quality.</p></div></li>
+        <li><p class="when">Aug 2023 to May 2024</p><div><h3>Research Assistant</h3><p>Center for Design and New Media, IIIT-Delhi</p><p>Built a prompt-to-3D game generation pipeline, and a 3D-lifting and rigging pipeline for animatable characters.</p></div></li>
+        <li><p class="when">Jan to Jul 2023</p><div><h3>PhD Research Intern</h3><p>Adobe, Media and Data Science Research</p><p>Harmonizing neural radiance fields, and text-based 3D asset generation with hypernetworks.</p></div></li>
+        <li><p class="when">Jan 2018 to Sep 2025</p><div><h3>PhD, Computer Science</h3><p>IIIT-Delhi, Graphics Research Group</p><p>Thesis: <a href="https://repository.iiitd.edu.in/jspui/handle/123456789/1783">Learning-based 3D reconstruction and synthesis problems</a>, advised by Prof. Ojaswa Sharma.</p></div></li>
+        <li><p class="when">Jun to Nov 2017</p><div><h3>Machine Learning Engineer</h3><p>Neuron</p><p>Owned an AI email assistant for scheduling meetings from end to end, built several chatbots, and helped build the company’s ML platform.</p></div></li>
+        <li><p class="when">Jan to Mar 2017</p><div><h3>Machine Learning and Backend Intern</h3><p>Neuron</p><p>Built an NLP application for information extraction.</p></div></li>
+        <li><p class="when">May to Jun 2016</p><div><h3>Backend Intern</h3><p>Neuron</p><p>Helped create a REST backend and connected ML libraries to it.</p></div></li>
+        <li><p class="when">Dec 2014 to Mar 2015</p><div><h3>Software Engineering Intern</h3><p>Sixth Sense Mobile Solutions, UK (remote)</p><p>Helped develop an enterprise recruiting platform.</p></div></li>
+      </ol>
+    </section>
+    <section aria-labelledby="com-h">
+      <h2 id="com-h">Teaching and service</h2>
+      <div class="cols">
+        <div><h3>Reviewing</h3><p>AAAI 2027, CVPR 2025, WACV 2025, WACV 2021 and CGI 2019.</p></div>
+        <div><h3>Mentoring</h3><p>PhD and B.Tech students working on computer vision, generative modeling, 3D reconstruction and multimodal learning.</p></div>
+        <div><h3>Teaching</h3><p>Teaching assistant at IIIT-Delhi for Scientific Computing (2022), Computer Graphics (2019 and 2021) and Machine Learning (2018).</p></div>
+      </div>
+    </section>
+    <section id="contact" aria-labelledby="con-h">
+      <h2 id="con-h">Contact</h2>
+      <p class="big"><a href="mailto:aradhya.mathur95@gmail.com">aradhya.mathur95@gmail.com</a></p>
+      <p class="else"><a href="https://github.com/aradhyamathur">GitHub</a><a href="https://scholar.google.com/citations?user=6gzQDwQAAAAJ">Google Scholar</a><a href="https://twitter.com/aradhyanmathur">X</a><a href="https://dblp.org/pid/263/7644.html">DBLP</a></p>
+      <p class="credit">Based in Delhi, India. The bunny is from the Stanford 3D Scanning Repository, and the teapot is Martin Newell's.</p>
+    </section>
+  </div>
+</main>
+
+<nav class="route" aria-label="Projects along the avenue">
+    <ol>
+      <li><a data-stop href="#top"><span>Start</span></a></li>
+      <li><a data-stop href="#curvy"><span>Curvy</span></a></li>
+      <li><a data-stop href="#mvgaussian"><span>MVGaussian</span></a></li>
+      <li><a data-stop href="#designsense"><span>DesignSense</span></a></li>
+      <li><a data-stop href="#hire"><span>HIRE</span></a></li>
+      <li><a data-stop href="#medical"><span>Medical color</span></a></li>
+      <li><a data-stop href="#aerial"><span>Aerial</span></a></li>
+      <li><a data-stop href="#robotics"><span>Robotics</span></a></li>
+    </ol>
+</nav>
+<button id="motion" type="button" hidden>Pause snow</button>
+<script src="main.js" defer></script>
+</body>
+</html>
